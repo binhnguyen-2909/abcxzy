@@ -1,20 +1,10 @@
-checkpoints/
+# Only ignore these specific items
 *.pt
-*.jpg
-*.png
 __pycache__/
 *.log
-newdata_real/cache_feats/
-newdata_real/*.txt
-results/*.log
-results/*.csv
-results/*.json
-results/*.jpg
-results/*.png
-results/*.html
-runs/
-labels/
-labels_handdraw/
-labels_truth/
-processed/
-deliverable_dataset/
+*.csv
+*.json
+*.jpg
+*.png
+*.html
+*.pyc
